@@ -1,0 +1,8 @@
+# Starter dependencies. Freeze tested versions after setting up your environment.
+torch
+numpy
+pandas
+scikit-learn
+matplotlib
+jupyterlab
+ipykernel

@@ -1,0 +1,49 @@
+{
+  "name": "UCI Wine (cultivar classification)",
+  "source": "https://archive.ics.uci.edu/dataset/109/wine",
+  "download_url": "https://archive.ics.uci.edu/static/public/109/wine.zip",
+  "dataset_doi": "10.24432/C5PC7J",
+  "license": "CC BY 4.0 (see UCI source page)",
+  "downloaded_at_utc": "2027-01-01T09:06:23.579357+00:00",
+  "rows": 178,
+  "feature_count": 13,
+  "feature_order": [
+    "alcohol",
+    "malic_acid",
+    "ash",
+    "alcalinity_of_ash",
+    "magnesium",
+    "total_phenols",
+    "flavanoids",
+    "nonflavanoid_phenols",
+    "proanthocyanins",
+    "color_intensity",
+    "hue",
+    "od280/od315_of_diluted_wines",
+    "proline"
+  ],
+  "target_column": "target",
+  "target_mapping": {
+    "0": "UCI cultivar 1",
+    "1": "UCI cultivar 2",
+    "2": "UCI cultivar 3"
+  },
+  "class_counts": {
+    "0": 59,
+    "1": 71,
+    "2": 48
+  },
+  "missing_values": 0,
+  "transformations": [
+    "Preserved row order and feature values.",
+    "Added header; moved first raw column (class) to last CSV column (target).",
+    "Converted UCI class IDs 1,2,3 to PyTorch targets 0,1,2."
+  ],
+  "split_status": "Unsplit full dataset; create train/validation/test splits before fitting preprocessing.",
+  "sha256": {
+    "data/raw/wine.zip": "2bae62c4481220623579d4c4fb36b55652b6b75e06e49fa1981b8198362dfdab",
+    "data/raw/wine.data": "6be6b1203f3d51df0b553a70e57b8a723cd405683958204f96d23d7cd6aea659",
+    "data/raw/wine.names": "f1b84f2ef845e0bdebf13e14fa7a213e56de4f1baa40c5974dbd1ee51c5ae710",
+    "data/wine.csv": "cb5276c069af0b5706c9244366eccf5dc8889b3ed9b286e07c710b6430cbb3dc"
+  }
+}
